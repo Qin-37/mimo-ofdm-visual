@@ -1,0 +1,43 @@
+# build artefacts
+*.o
+*.d
+*.obj
+*.a
+*.lib
+*.exe
+*.out
+*.bin
+*.pyc
+__pycache__/
+*.qdb
+*.cdb
+*.hdb
+*.vo
+incremental_db/
+output_files/
+work/
+
+# LaTeX
+*.aux
+*.log
+*.blg
+*.toc
+*.synctex.gz
+*.bbl
+
+# data / datasets (download separately)
+*.npz
+*.npy
+*.tar
+*.gz
+*.mat
+data_batch*
+*-idx*-ubyte
+FashionMNIST/
+cifar-10-batches-py/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
